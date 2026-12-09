@@ -22,7 +22,7 @@ export const metadata: Metadata = {
 };
 
 const EFFECTIVE = "December 8, 2026";
-const PRIVACY_EMAIL = "privacy@process-supreme.com";
+const PRIVACY_EMAIL = "hello@process-supreme.com";
 
 /**
  * Site privacy policy. Covers this website only: the contact form and
