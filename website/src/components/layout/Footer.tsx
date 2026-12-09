@@ -35,8 +35,14 @@ export function Footer() {
           </p>
         </div>
         <div className="py-5 border-t border-line flex flex-wrap items-center justify-between gap-4 text-tele-sm uppercase">
-          <span className="text-dim">
-            © {new Date().getFullYear()} Process Supreme LLC
+          <span className="flex flex-wrap items-center gap-x-5 gap-y-2 text-dim">
+            <span>© {new Date().getFullYear()} Process Supreme LLC</span>
+            <Link href="/privacy" className="hover:text-amber transition-colors">
+              Privacy
+            </Link>
+            <Link href="/terms" className="hover:text-amber transition-colors">
+              Terms
+            </Link>
           </span>
           <span className="text-amber normal-case">PS, we love you</span>
         </div>

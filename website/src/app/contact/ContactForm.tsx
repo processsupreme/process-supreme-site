@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { Button } from "@/components/ui/Button";
 import { motion, AnimatePresence } from "framer-motion";
@@ -240,6 +241,16 @@ export function ContactForm() {
       >
         {status === "submitting" ? "Sending..." : "Send message →"}
       </Button>
+
+      <p className="font-mono text-tele-sm text-dim text-center">
+        We use this to reply to you, nothing else.{" "}
+        <Link
+          href="/privacy"
+          className="text-mute underline decoration-steel-deep underline-offset-4 hover:text-amber hover:decoration-amber transition-colors"
+        >
+          Privacy
+        </Link>
+      </p>
     </form>
   );
 }
